@@ -34,7 +34,7 @@ export const metadata: Metadata = {
 
 export default function Home() {
  const projects = getAllProjects();
- const selected = ["website-em-ub", "bcc-website", "gestory"].flatMap(slug => {
+ const selected = ["website-em-ub", "bcc-website", "telaahkarier"].flatMap(slug => {
   const project = projects.find(p => p.slug === slug);
   return project ? [project] : [];
  });

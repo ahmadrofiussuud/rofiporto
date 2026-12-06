@@ -46,8 +46,7 @@ export const COMPETITION_SECTIONS: CompetitionSection[] = [
                 award: "blue",
                 description: "Menjadi finalis Divisi 8 RPL pada GEMASTIK 2026.",
                 date: "2026",
-                image: "",
-                certificateNote: "Dokumentasi belum ditambahkan"
+                image: "/images/competitions/finalis-gemastik-xix-2026-rpl.jpeg"
             },
             // 1. Juara Umum (YPS & IPB)
             {
