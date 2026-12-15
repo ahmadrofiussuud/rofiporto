@@ -332,6 +332,14 @@ export const COMPETITION_SECTIONS: CompetitionSection[] = [
         description: "Kontribusi langsung dalam lingkungan profesional nyata dan inkubasi kepemimpinan produk.",
         items: [
             {
+                title: "Best Stand — Demo-Day Showcase Capstone Project PTI FILKOM UB 2026",
+                result: "Best Stand",
+                award: "gold",
+                description: "Bersama Kelompok B4 meraih penghargaan Best Stand pada Demo-Day Showcase Capstone Project PTI FILKOM Universitas Brawijaya, 10 Desember 2026.",
+                date: "Des 2026",
+                image: "/images/competitions/best-stand-capstone-pti-filkom-2026.png"
+            },
+            {
                 title: "Curriculum Intern - StudiLanjut",
                 result: "Internship",
                 award: "emerald",
