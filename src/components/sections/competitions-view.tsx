@@ -41,6 +41,15 @@ export const COMPETITION_SECTIONS: CompetitionSection[] = [
                 image: "/images/competitions/mawapres-filkom-2027-juara-1.png"
             },
             {
+                title: "Juara 1 Business Model Canvas — ME Fair 6.0 UIN Jakarta",
+                result: "Juara 1",
+                award: "gold",
+                description: "Meraih Juara 1 pada kategori Business Model Canvas dalam kompetisi ME Fair 6.0 yang diselenggarakan oleh UIN Jakarta.",
+                date: "2026",
+                image: "",
+                certificateNote: "Sertifikat belum tersedia"
+            },
+            {
                 title: "Finalis GEMASTIK 2026 — Divisi 8 RPL",
                 result: "Finalis",
                 award: "blue",
@@ -54,7 +63,7 @@ export const COMPETITION_SECTIONS: CompetitionSection[] = [
                 result: "Grand Champion",
                 award: "gold",
                 description: "Juara Umum (Grand Champion & Winner) mewakili Universitas Brawijaya pada ajang internasional 2nd Youth Project Series (YPS) di Malaysia.",
-                date: "Agu 2024",
+                date: "Agu 2026",
                 image: "/images/competitions/(GRAND CHAMPION) 2ndYPS.png"
             },
             {
@@ -72,7 +81,7 @@ export const COMPETITION_SECTIONS: CompetitionSection[] = [
                 result: "Juara 3 Inter",
                 award: "bronze",
                 description: "Peringkat 3 (2nd Winner) pada kompetisi inovasi mahasiswa internasional 2nd Youth Project Series (YPS) di Malaysia.",
-                date: "Agu 2024",
+                date: "Agu 2026",
                 image: "/images/competitions/SERTIF JUARA 3 YPS.png"
             },
             {
@@ -80,7 +89,7 @@ export const COMPETITION_SECTIONS: CompetitionSection[] = [
                 result: "Juara 4 Inter",
                 award: "silver",
                 description: "Meraih 1st Runner Up (Peringkat 4) dalam kategori kompetisi inovasi pada 2nd Youth Project Series (YPS).",
-                date: "Agu 2024",
+                date: "Agu 2026",
                 image: "/images/competitions/SERTIF JUARA 4 YPS.png"
             },
 
@@ -178,7 +187,7 @@ export const COMPETITION_SECTIONS: CompetitionSection[] = [
                 result: "Gold Medal",
                 award: "gold",
                 description: "Peraih Medali Emas untuk kategori riset dan inovasi pada kompetisi internasional 2nd Youth Project Series (YPS) di Malaysia.",
-                date: "Agu 2024",
+                date: "Agu 2026",
                 image: "/images/competitions/SERTIF GOLD MEDAL YPS.png"
             },
             {
@@ -241,6 +250,15 @@ export const COMPETITION_SECTIONS: CompetitionSection[] = [
                 date: "Nov 2025",
                 image: "/images/competitions/bronze medal neira.jpg"
             },
+            {
+                title: "Bronze Medal — Mandalika Essay Competition, Universitas Mataram",
+                result: "Bronze Medal",
+                award: "bronze",
+                description: "Meraih Bronze Medal dalam Mandalika Essay Competition yang diselenggarakan oleh Universitas Mataram.",
+                date: "2026",
+                image: "",
+                certificateNote: "Sertifikat belum tersedia"
+            },
 
             // 10. Fav-an (Favorite Poster)
             {
@@ -248,7 +266,7 @@ export const COMPETITION_SECTIONS: CompetitionSection[] = [
                 result: "Favorite Poster",
                 award: "gold",
                 description: "Terpilih sebagai Favorite Poster dalam presentasi inovasi di 2nd Youth Project Series (YPS) Malaysia.",
-                date: "Agu 2024",
+                date: "Agu 2026",
                 image: "/images/competitions/SERTIF FAV POSTER YPS.png"
             },
             {
