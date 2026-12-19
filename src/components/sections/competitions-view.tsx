@@ -41,15 +41,6 @@ export const COMPETITION_SECTIONS: CompetitionSection[] = [
                 image: "/images/competitions/mawapres-filkom-2027-juara-1.png"
             },
             {
-                title: "Juara 1 Business Model Canvas — ME Fair 6.0 UIN Jakarta",
-                result: "Juara 1",
-                award: "gold",
-                description: "Meraih Juara 1 pada kategori Business Model Canvas dalam kompetisi ME Fair 6.0 yang diselenggarakan oleh UIN Jakarta.",
-                date: "2026",
-                image: "",
-                certificateNote: "Sertifikat belum tersedia"
-            },
-            {
                 title: "Finalis GEMASTIK 2026 — Divisi 8 RPL",
                 result: "Finalis",
                 award: "blue",
@@ -91,6 +82,15 @@ export const COMPETITION_SECTIONS: CompetitionSection[] = [
                 description: "Meraih 1st Runner Up (Peringkat 4) dalam kategori kompetisi inovasi pada 2nd Youth Project Series (YPS).",
                 date: "Agu 2026",
                 image: "/images/competitions/SERTIF JUARA 4 YPS.png"
+            },
+            {
+                title: "Juara 1 Business Model Canvas — ME Fair 6.0 UIN Jakarta",
+                result: "Juara 1",
+                award: "gold",
+                description: "Meraih Juara 1 pada kategori Business Model Canvas dalam kompetisi ME Fair 6.0 yang diselenggarakan oleh UIN Jakarta.",
+                date: "2026",
+                image: "",
+                certificateNote: "Sertifikat belum tersedia"
             },
 
             // 3. Juara 1 Nasional
