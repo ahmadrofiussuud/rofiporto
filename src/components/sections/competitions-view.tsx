@@ -256,8 +256,15 @@ export const COMPETITION_SECTIONS: CompetitionSection[] = [
                 award: "bronze",
                 description: "Meraih Bronze Medal dalam Mandalika Essay Competition yang diselenggarakan oleh Universitas Mataram.",
                 date: "2026",
-                image: "",
-                certificateNote: "Sertifikat belum tersedia"
+                image: "/images/competitions/mandalika-mec-9-bronze-medal.png"
+            },
+            {
+                title: "Juara Umum — Mandalika Essay Competition (MEC 9)",
+                result: "Juara Umum",
+                award: "gold",
+                description: "Universitas Brawijaya meraih Juara Umum pada Lomba Essay Tingkat Nasional MEC 9 (Mandalika Essay Competition) yang diselenggarakan oleh Universitas Mataram.",
+                date: "Okt 2026",
+                image: "/images/competitions/mandalika-mec-9-juara-umum.png"
             },
 
             // 10. Fav-an (Favorite Poster)
