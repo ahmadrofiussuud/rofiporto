@@ -89,8 +89,8 @@ export const COMPETITION_SECTIONS: CompetitionSection[] = [
                 award: "gold",
                 description: "Meraih Juara 1 pada kategori Business Model Canvas dalam kompetisi ME Fair 6.0 yang diselenggarakan oleh UIN Jakarta.",
                 date: "2026",
-                image: "",
-                certificateNote: "Sertifikat belum tersedia"
+                image: "/images/competitions/me-fair-6-uin-jakarta-placeholder.png",
+                certificateNote: "Dokumentasi sementara — sertifikat asli menyusul"
             },
 
             // 3. Juara 1 Nasional
