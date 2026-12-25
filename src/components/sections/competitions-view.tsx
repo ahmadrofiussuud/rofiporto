@@ -65,6 +65,14 @@ export const COMPETITION_SECTIONS: CompetitionSection[] = [
                 date: "Jun 2026",
                 image: "/images/competitions/Sertif Juara Umum.jpeg"
             },
+            {
+                title: "Juara Umum — Mandalika Essay Competition (MEC 9)",
+                result: "Juara Umum",
+                award: "gold",
+                description: "Universitas Brawijaya meraih Juara Umum pada Lomba Essay Tingkat Nasional MEC 9 (Mandalika Essay Competition) yang diselenggarakan oleh Universitas Mataram.",
+                date: "Okt 2026",
+                image: "/images/competitions/mandalika-mec-9-juara-umum.png"
+            },
 
             // 2. Juara Internasional (Juara 3 & Juara 4 YPS)
             {
@@ -89,8 +97,15 @@ export const COMPETITION_SECTIONS: CompetitionSection[] = [
                 award: "gold",
                 description: "Meraih Juara 1 pada kategori Business Model Canvas dalam kompetisi ME Fair 6.0 yang diselenggarakan oleh UIN Jakarta.",
                 date: "2026",
-                image: "/images/competitions/me-fair-6-uin-jakarta-placeholder.png",
-                certificateNote: "Dokumentasi sementara — sertifikat asli menyusul"
+                image: "/images/competitions/me-fair-6-uin-jakarta-juara-1.png"
+            },
+            {
+                title: "Juara 1 Business Model Canvas — Tim Lomba Dulu Abis Itu Futsal",
+                result: "Juara 1",
+                award: "gold",
+                description: "Meraih Juara 1 pada kategori Business Model Canvas dalam kompetisi ME Fair 6.0 UIN Syarif Hidayatullah Jakarta bersama tim Lomba Dulu Abis Itu Futsal.",
+                date: "2026",
+                image: "/images/competitions/me-fair-6-uin-jakarta-team-juara-1.png"
             },
 
             // 3. Juara 1 Nasional
@@ -257,14 +272,6 @@ export const COMPETITION_SECTIONS: CompetitionSection[] = [
                 description: "Meraih Bronze Medal dalam Mandalika Essay Competition yang diselenggarakan oleh Universitas Mataram.",
                 date: "2026",
                 image: "/images/competitions/mandalika-mec-9-bronze-medal.png"
-            },
-            {
-                title: "Juara Umum — Mandalika Essay Competition (MEC 9)",
-                result: "Juara Umum",
-                award: "gold",
-                description: "Universitas Brawijaya meraih Juara Umum pada Lomba Essay Tingkat Nasional MEC 9 (Mandalika Essay Competition) yang diselenggarakan oleh Universitas Mataram.",
-                date: "Okt 2026",
-                image: "/images/competitions/mandalika-mec-9-juara-umum.png"
             },
 
             // 10. Fav-an (Favorite Poster)
