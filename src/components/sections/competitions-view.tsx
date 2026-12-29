@@ -45,7 +45,7 @@ export const COMPETITION_SECTIONS: CompetitionSection[] = [
                 result: "Finalis",
                 award: "blue",
                 description: "Menjadi finalis Divisi 8 RPL pada GEMASTIK 2026.",
-                date: "2026",
+                date: "Nov 2026",
                 image: "/images/competitions/finalis-gemastik-xix-2026-rpl.jpeg"
             },
             // 1. Juara Umum (YPS & IPB)
@@ -78,7 +78,7 @@ export const COMPETITION_SECTIONS: CompetitionSection[] = [
                 result: "Juara 1",
                 award: "gold",
                 description: "Meraih Juara 1 pada kategori Business Model Canvas dalam kompetisi ME Fair 6.0 UIN Syarif Hidayatullah Jakarta bersama tim Lomba Dulu Abis Itu Futsal.",
-                date: "2026",
+                date: "Des 2026",
                 image: "/images/competitions/me-fair-6-uin-jakarta-team-juara-1.png"
             },
 
@@ -104,7 +104,7 @@ export const COMPETITION_SECTIONS: CompetitionSection[] = [
                 result: "Juara 1",
                 award: "gold",
                 description: "Meraih Juara 1 pada kategori Business Model Canvas dalam kompetisi ME Fair 6.0 yang diselenggarakan oleh UIN Jakarta.",
-                date: "2026",
+                date: "Des 2026",
                 image: "/images/competitions/me-fair-6-uin-jakarta-juara-1.png"
             },
 
@@ -270,7 +270,7 @@ export const COMPETITION_SECTIONS: CompetitionSection[] = [
                 result: "Bronze Medal",
                 award: "bronze",
                 description: "Meraih Bronze Medal dalam Mandalika Essay Competition yang diselenggarakan oleh Universitas Mataram.",
-                date: "2026",
+                date: "Okt 2026",
                 image: "/images/competitions/mandalika-mec-9-bronze-medal.png"
             },
 
@@ -353,8 +353,7 @@ export const COMPETITION_SECTIONS: CompetitionSection[] = [
                 award: "purple",
                 description: "Menjadi pemateri dalam Business Plan Competition yang diselenggarakan UKM Kewirausahaan Universitas Muhammadiyah Sidoarjo.",
                 date: "30 Jan 2027",
-                image: "",
-                certificateNote: "Sertifikat belum tersedia"
+                image: "/images/competitions/pemateri-business-plan-competition-umsida-2027.png"
             },
             {
                 title: "Speaker - StudiLanjut Universe",
