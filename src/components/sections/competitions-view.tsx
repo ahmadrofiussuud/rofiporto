@@ -348,6 +348,15 @@ export const COMPETITION_SECTIONS: CompetitionSection[] = [
                 image: "/images/competitions/pemateri-workshop-product-management-bcc.jpg"
             },
             {
+                title: "Pemateri Business Plan Competition — UKM Kewirausahaan UMSIDA",
+                result: "Pemateri",
+                award: "purple",
+                description: "Menjadi pemateri dalam Business Plan Competition yang diselenggarakan UKM Kewirausahaan Universitas Muhammadiyah Sidoarjo.",
+                date: "30 Jan 2027",
+                image: "",
+                certificateNote: "Sertifikat belum tersedia"
+            },
+            {
                 title: "Speaker - StudiLanjut Universe",
                 result: "Speaker",
                 award: "purple",
